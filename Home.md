@@ -11,6 +11,6 @@ In questa pagina si trova l'indice delle pagine didattiche di Matematica: grafic
 
 # Indice
 
-## Grafici
+- Grafici
 
 
