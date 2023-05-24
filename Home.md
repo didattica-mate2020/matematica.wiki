@@ -1,5 +1,16 @@
-Welcome to the matematica wiki!
+# Welcome to the Matematica wiki!  
+**Pagina in allestimento!**
 
-# This is my first page
+----
 
-Qui potrete trovare dei [link](https://www.mate2020.eu) interessanti. Qui invece troverete una simpatica [simulazione](https://www.mate2020.eu/htm/didattica/moto_parabolico.html)
+In questa pagina si trova l'indice delle pagine didattiche di Matematica: grafici, animazioni, esempi per comprendere e studiare meglio.
+
+**N.B.:** le pagine sono create con Jupyter Lab: i files sorgente sono accessibili [qui](https://github.com/didattica-mate2020/matematica)
+
+---
+
+# Indice
+
+## Grafici
+
+
